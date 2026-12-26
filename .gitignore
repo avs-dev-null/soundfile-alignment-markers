@@ -1,0 +1,65 @@
+# ---------------------------------------------------------------------------
+# .gitignore for soundfile-markers
+# ---------------------------------------------------------------------------
+
+# --- Python bytecode & caches ---------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+
+# --- Virtual environments --------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# --- Packaging / build -----------------------------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+eggs/
+*.egg
+
+# --- Type checkers & linters ----------------------------------------------
+.mypy_cache/
+.pyright/
+.pytype/
+.ruff_cache/
+
+# --- Test caches -----------------------------------------------------------
+.pytest_cache/
+.cache/
+.tox/
+.nox/
+
+# --- Coverage --------------------------------------------------------------
+.coverage
+.coverage.*
+htmlcov/
+
+# --- Generated test outputs (see tests/conftest.py) ------------------------
+# Regenerated on every test run: WAV artifacts + spectrograms and HTML report.
+test_artifacts/
+report.html
+*.spectrogram.png
+
+# --- Packaging artifacts ---------------------------------------------------
+audio-analyzer.zip
+
+# --- Service directories (excluded from packaging / pytest collection) -----
+_archive/
+_test_out/
+
+# --- Editors & IDEs --------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- OS --------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
